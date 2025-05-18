@@ -1,0 +1,68 @@
+Welcome to the MegaHackModification wiki!
+📘 Wiki (EN): Mod for MegaHack
+🔧 Overview
+
+Welcome to the official repository of the modification for MegaHack! This project is a patch of the cheat indicator and time of MegaHack, aimed at Experiment in which we made software that will help in the evil of levels.
+🚀 Features
+
+    ✅ Fully compatible with MegaHack
+
+    ⚙️ New tools and enhancements
+
+    🎨 Custom UI configuration
+
+    🐞 Bug fixes and performance improvements
+
+📥 Installation
+
+    Download the latest release from Releases.
+
+    Extract all files into your MegaHack directory.
+
+    Follow the instructions in README.md.
+
+💡 Requirements
+
+    MegaHack version 8.0.6-beta
+
+    Windows 10/11
+
+    .NET Framework
+
+🤝 Contributing
+
+Want to help? Check out CONTRIBUTING.md and feel free to open a pull request!
+
+📘 Wiki (RU): Модификация для МегаХака
+🔧 Описание
+
+Добро пожаловать в официальный репозиторий модификации для МегаХака! Этот проект представляет собой патч чит индикатора и времени мегахака, направленное на Експеремент в котором мы зделали ПО которое будет помогать в зломе уровней
+🚀 Возможности
+
+    ✅ Полная совместимость с MegaHack
+
+    ⚙️ Новые функции и инструменты
+
+    🎨 Пользовательские настройки интерфейса
+
+    🐞 Исправление ошибок и улучшение стабильности
+
+📥 Установка
+
+    Скачайте релиз из Releases.
+
+    Распакуйте содержимое архива в папку с MegaHack.
+
+    Следуйте инструкциям в README.md.
+
+💡 Требования
+
+    MegaHack версии 8.0.6-beta
+
+    Windows 10/11
+
+    .NET Framework
+
+🤝 Участие
+
+Хотите внести вклад? Ознакомьтесь с CONTRIBUTING.md и открывайте pull requests!
